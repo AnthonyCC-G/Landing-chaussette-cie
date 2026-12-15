@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chaussette &amp; Cie - Retrouvailles pour chaussettes orphelines</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barre du haut : navbar (5 liens) et bouton de thème -->
+  <div class="topbar">
+    <header class="navbar">
+      <a href="#hero" class="nav-item">Accueil</a>
+      <a href="#cards" class="nav-item">Pourquoi nous</a>
+      <a href="#temoignage" class="nav-item">Témoignages</a>
+      <a href="#etapes" class="nav-item">Comment ça marche</a>
+      <a href="#footer" class="nav-item">Contact</a>
+    </header>
+
+    <button class="theme-btn" id="theme-btn" type="button" aria-label="Changer la couleur du site">
+      <span class="theme-dot"></span>
+      <span id="theme-nom">Bleu</span>
+    </button>
+  </div>
+
+  <!-- Zone 1 : accueil (carrousel de 3 slides et bouton d'action) -->
+  <section class="hero" id="hero">
+    <div class="slide active">
+      <h1>Votre chaussette a disparu ?<br>Nous la retrouvons.</h1>
+      <p>L'agence qui réunit les paires séparées depuis 2019.</p>
+    </div>
+    <div class="slide">
+      <h1>87 % de retrouvailles</h1>
+      <p>Les 13 % restants ont choisi la liberté.</p>
+    </div>
+    <div class="slide">
+      <h1>12 480 paires réunies</h1>
+      <p>Peut-être la vôtre sera la prochaine.</p>
+    </div>
+    <a href="#footer" class="cta">Lancer la recherche</a>
+  </section>
+
+  <!-- Séparateur blanc -->
+  <div class="band"></div>
+
+  <!-- Zone 2 : avantages (2 cards) -->
+  <section class="cards" id="cards">
+    <article class="card card-light">
+      <h2>Détectives certifiés</h2>
+      <p>Nos enquêteurs fouillent sous les lits, derrière les radiateurs et dans le tambour du lave-linge. Aucun recoin ne leur résiste.</p>
+    </article>
+    <article class="card card-dark">
+      <h2>Garantie câlin</h2>
+      <p>Chaussette non retrouvée ? Nous vous offrons une paire neuve et un câlin de réconfort. C'est écrit dans le contrat.</p>
+    </article>
+  </section>
+
+  <!-- Séparateur blanc -->
+  <div class="band"></div>
+
+  <!-- Zone 3 : témoignage -->
+  <section class="hero hero-night" id="temoignage">
+    <div class="slide active temoignage">
+      <blockquote>« J'avais perdu ma chaussette gauche en 2021.<br>Elle m'attendait dans la housse de couette. Merci, Chaussette &amp; Cie ! »</blockquote>
+      <p>Marie, Lille — satisfaite et bien chaussée</p>
+    </div>
+  </section>
+
+  <!-- Séparateur blanc -->
+  <div class="band"></div>
+
+  <!-- Zone 4 : étapes (3 cards en diagonale) -->
+  <section class="diagonal" id="etapes">
+    <article class="card card-light diag-1">
+      <h2>1. Déclarez</h2>
+      <p>Décrivez votre chaussette : couleur, motif, trou éventuel.</p>
+    </article>
+    <article class="card card-dark diag-2">
+      <h2>2. Nous enquêtons</h2>
+      <p>Notre équipe mène une enquête minutieuse, de la machine à laver jusqu'au fond du tiroir.</p>
+    </article>
+    <article class="card card-accent diag-3">
+      <h2>3. Retrouvailles</h2>
+      <p>La paire est réunie. Un moment d'émotion garanti.</p>
+    </article>
+  </section>
+
+  <!-- Séparateur blanc -->
+  <div class="band"></div>
+
+  <!-- Zone 5 : footer (formulaire et informations) -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+
+      <!-- Formulaire de démonstration (sans envoi réel) -->
+      <form class="form" id="form-chaussette">
+        <h2>Vous avez trouvé une chaussette orpheline ?</h2>
+        <p class="form-intro">Dites-nous où elle se cache, nous préviendrons sa moitié.</p>
+
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="prenom">Prénom</label>
+        <input type="text" id="prenom" name="prenom" required>
+
+        <label for="message">Où l'avez-vous trouvée ?</label>
+        <textarea id="message" name="message" rows="3"></textarea>
+
+        <button type="submit" class="btn-envoyer">Envoyer</button>
+        <p class="form-merci" id="form-merci" hidden>Merci ! Nos détectives sont déjà sur l'affaire.</p>
+      </form>
+
+      <!-- Informations de contact -->
+      <div class="footer-infos">
+        <div>
+          <h3>Contactez-nous</h3>
+          <p>contact@chaussette-et-cie.example</p>
+          <p>Rue du Tiroir Gauche, Sous-le-Lit</p>
+        </div>
+        <div>
+          <h3>Horaires</h3>
+          <p>Du lundi au vendredi, 9h - 18h</p>
+          <p>Le week-end, nous cherchons aussi.</p>
+        </div>
+        <div>
+          <h3>L'agence</h3>
+          <p>Notre équipe</p>
+          <p>Mentions légales</p>
+        </div>
+      </div>
+
+      <p class="mentions">&copy; 2026 Chaussette &amp; Cie. Aucune chaussette n'a été blessée pendant la réalisation de ce site.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
